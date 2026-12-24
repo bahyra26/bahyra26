@@ -1,322 +1,88 @@
 <div align="center">
 
-  <!-- Dynamic Waving Header Banner in Sage Green Gradient -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:354F52,50:52796F,100:84A98C&height=200&section=header&text=BAHY&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Information%20Technology%20@%20ITS%20Surabaya&descAlignY=56&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:354F52,50:52796F,100:84A98C&height=170&section=header&text=Rayyan%20Ahmad%20Bahy&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Technology%20%7C%20ITS%20Surabaya&descAlignY=60&descAlign=50" width="100%" alt="Rayyan Ahmad Bahy header banner" />
 
-  <!-- Animated Greeting & Typing Subtitle -->
-  <h3>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="30" height="30" />
-    Hi there, I'm Bahy!
-  </h3>
-
-  <p align="center">
-    <a href="https://bahy.my.id">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=52796F&center=true&vCenter=true&width=560&lines=Information+Technology+@+ITS+Surabaya;3rd+Place+Web+Competition+@+Community.id;Building+Scalable+Web+%26+Mobile+Solutions;Fullstack+Dev+%26+System+Builder" alt="Typing SVG" />
+  <p>
+    <a href="https://www.bahy.my.id">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=900&color=52796F&center=true&vCenter=true&width=560&lines=Information+Technology+%40+ITS+Surabaya;Programming+Staff+%40+ICHIRO+ITS+%7C+Front-End+%40+ARA+8.0;3rd+Place+Web+Competition+(.id+Community+Medan+2026);Full-Stack+Web%2C+Mobile%2C+%26+Robotics+Software" alt="Role summary" />
     </a>
   </p>
 
-  <!-- Quick Status Badges -->
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=bahyra26&label=Profile%20Views&color=84A98C&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/badge/status-open_to_collaborate-52796F?style=flat-square&logo=git&logoColor=white" alt="Status" />
-    <img src="https://img.shields.io/badge/Education-ITS_Surabaya-354F52?style=flat-square&logo=googleclassroom&logoColor=white" alt="ITS" />
-    <img src="https://img.shields.io/badge/Theme-Sage_Green-8FA58A?style=flat-square&logo=greensock&logoColor=white" alt="Theme" />
+  <p>
+    <a href="https://www.bahy.my.id"><img src="https://img.shields.io/badge/Portfolio-bahy.my.id-84A98C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio bahy.my.id" /></a>
+    <a href="https://www.linkedin.com/in/rayyan-ahmad-bahy-rachmandika-231204303"><img src="https://img.shields.io/badge/LinkedIn-Connect-52796F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:5027261073@student.its.ac.id"><img src="https://img.shields.io/badge/Email-Contact-354F52?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=bahyra26&label=Views&color=84A98C&style=for-the-badge" alt="Profile Views" />
   </p>
 
-  <br/>
-
-  <!-- Interactive Action Buttons with LinkedIn & Portfolio -->
-  <a href="https://bahy.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-bahy.my.id-84A98C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/rayyan-ahmad-bahy-rachmandika-231204303" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-52796F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/bahyra26">
-    <img src="https://img.shields.io/badge/GitHub-bahyra26-354F52?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:5027261073@student.its.ac.id">
-    <img src="https://img.shields.io/badge/Email-Get_in_Touch-2F3E46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
 </div>
-
-<br/>
 
 ---
 
-### 💻 `01 / TERMINAL PROFILE`
+### About Me
+
+First-year **Information Technology** student at **Institut Teknologi Sepuluh Nopember (ITS)** Surabaya, focused on full-stack web, mobile, and robotics software.
+
+- **Programming Staff, ICHIRO ITS**: developing a Standard Kalman Filter state estimator in C++ fusing IMU data with odometry for the humanoid robot.
+- **Front-End Staff, ARA 8.0**: developing and maintaining the front-end interface for [ara-its.id](https://www.ara-its.id/).
+- **Base**: Pasuruan & Surabaya, East Java, Indonesia.
+- **Open to**: internships, research collaborations, and product builds.
+
+---
+
+### Tech Stack
+
+| Area | Stack |
+| :--- | :--- |
+| **Web & Mobile** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Backend & DB** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Convex](https://img.shields.io/badge/Convex-52796F?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Tools & Others** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![UI/UX](https://img.shields.io/badge/UI%2FUX-52796F?style=flat-square) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-354F52?style=flat-square) |
+
+---
+
+### Featured Projects
+
+| Project | Role & Impact | Stack |
+| :--- | :--- | :--- |
+| [**SUBALAP**](https://subalap.web.id/) | AI smart-city civic reporting platform for Surabaya. **3rd Place**, Website Competition (.id Community Medan, 2026). Project Manager & Front-End Dev. | Next.js 16, Neon PostgreSQL, Leaflet, Supabase |
+| **Tiny Grow** | mHealth app for pregnancy and child-growth monitoring (WHO TB/U screening), UNEJ PDP research. Full-Stack App Dev ([admin repo](https://github.com/bahyra26/web-admin-tinygrow)). | Expo SDK 54, React Native, Supabase (RLS/Edge Fn) |
+| **Data Desa** | Government portal for DPMD Kab. Pasuruan (24 Kecamatan, 365 Desa/Kelurahan) with RBAC, exports, audit logs, and Supabase backups. Full-Stack Dev. | Laravel, PostgreSQL, Supabase, RBAC |
+| [**ICHIRO Booster K1 Goalkeeper**](https://ichiro-rayyan.vercel.app) | RL humanoid goalkeeper adaptation (arXiv:2510.18002) in Isaac Gym with interactive 3D web report (81.02% standard save rate). | Python, Isaac Gym, Next.js, Three.js |
+| [**SABER**](https://www.saber.web.id) | Upcycling marketplace connecting Indonesian UMKM leftovers with crafters (TECHCOMFEST 2027 entry), with Vision AI screening. | Next.js 16, Convex, Vision AI, Tailwind v4 |
+| [**KOLEARA**](https://koleara.vercel.app) | Peer tutoring marketplace for ITS freshmen with `@student.its.ac.id` OTP login, weighted matching, and QRIS escrow. | Next.js, Convex, OTP Auth, QRIS |
+
+More projects and live demos at **[www.bahy.my.id](https://www.bahy.my.id)**.
+
+---
+
+### Awards & Certifications
+
+**Awards**
+- **2026** | 3rd Place, Website Competition (SUBALAP), .id Community Medan
+- **2025** | Highest TKA Score in General Mathematics (70.70, distinction), MAN IC Pasuruan
+- **2024** | Gold Medal, National Olympiad of Outstanding Student (NOOS), National Level
+- **2023** | 2nd Place, Bebras Computational Thinking Challenge, National Level
+
+**Certifications**
+- **2026** | Fundamental Cybersecurity Certification, OmahTI Academy (Universitas Gadjah Mada)
+- **2025** | UI/UX Summer i-Degree, Woosong University, South Korea
+
+---
+
+### GitHub Stats
 
 <div align="center">
 
-```yaml
-╭─ bahy@its-surabaya ────────────────────────────────────────────────────────────╮
-│                                                                                │
-│  🎓 Degree         : Information Technology @ Sepuluh Nopember (ITS)           │
-│  📍 Origin / Base  : East Java, Indonesia 🇮🇩                                 │
-│  🏆 Recent Honor   : 3rd Place National Web Dev Competition @ Community.id     │
-│  🚀 Core Focus     : Fullstack Web, Smart Systems & Scalable Architecture      │
-│  🛠️ Active Stack   : Laravel, Next.js, React Native, TypeScript, PostgreSQL    │
-│  📜 Certifications : UI/UX (Woosong Univ, KR) • Cybersecurity (UGM OmahTI)     │
-│  🍵 Fuel           : Iced Matcha & Specialty Coffee                            │
-│                                                                                │
-╰────────────────────────────────────────────────────────────────────────────────╯
-```
+  <p>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=bahyra26&show_icons=true&border_radius=10&border_color=84A98C&bg_color=F7F9F7&title_color=354F52&icon_color=52796F&text_color=2F3E46" alt="Bahy GitHub stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bahyra26&layout=compact&border_radius=10&border_color=84A98C&bg_color=F7F9F7&title_color=354F52&text_color=2F3E46" alt="Bahy top languages" />
+  </p>
 
-</div>
+  <p>
+    <img src="https://streak-stats.demolab.com?user=bahyra26&theme=transparent&border_radius=10&stroke=84A98C&ring=52796F&fire=84A98C&currStreakNum=2F3E46&sideNums=2F3E46&currStreakLabel=52796F&sideLabels=52796F&dates=6F806A" width="90%" alt="Bahy GitHub streak stats" />
+  </p>
 
-<br/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-#### 🎯 Competency & Focus Radar
-
-| Domain | Proficiency Progress | Focus Level |
-| :--- | :---: | :---: |
-| 🌐 **Modern Web Dev** | `████████░░` | **80%** |
-| ⚡ **C / C++ Systems** | `███████░░░` | **70%** |
-| 🧮 **Algorithms & Logic** | `██████░░░░` | **60%** |
-| 🏗️ **Software Architecture** | `█████░░░░░` | **50%** |
-| 📦 **Data Structures** | `████░░░░░░` | **40%** |
-
-</td>
-<td width="50%" valign="top">
-
-#### ⚡ Quick Overview
-- 🎓 **Undergraduate**: Studying Information Technology at ITS Surabaya.
-- 💡 **Engineering**: Passionate about transforming problems into elegant, real-world software.
-- 🎨 **Design & Experience**: Bridging human-centered UI/UX design with robust backend logic.
-- 🚀 **Builder**: Experienced in leading development teams from prototyping to deployment.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-### 🏆 `02 / HONORS & CERTIFICATIONS`
-
-<br/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Awards-National%20Competitions-52796F?style=for-the-badge&logo=target&logoColor=white" width="100%" />
-      </div>
-      <br/>
-      <ul>
-        <li>🥉 <b>Juara 3 Web Competition</b> · <i>Community.id</i> (Platform SUBALAP)</li>
-        <li>🥇 <b>Gold Medalist</b> · <i>National Olympiad of Outstanding Student (NOOS) 2024</i></li>
-        <li>🥈 <b>Juara 2 Nasional</b> · <i>Bebras Computational Thinking Challenge 2023</i></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Credentials-International%20&%20Academic-354F52?style=for-the-badge&logo=codementor&logoColor=white" width="100%" />
-      </div>
-      <br/>
-      <ul>
-        <li>🌏 <b>UI/UX Summer i-Degree</b> · <i>Woosong University, South Korea (2025)</i></li>
-        <li>🛡️ <b>Fundamental Cybersecurity</b> · <i>OmahTI Academy, Universitas Gadjah Mada (2024)</i></li>
-        <li>📐 <b>Highest Math Distinction</b> · <i>MAN Insan Cendekia Pasuruan</i></li>
-        <li>👥 <b>Leadership Experience</b> · <i>Project Manager & Chief Committee Lead</i></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 🚀 `03 / FEATURED PROJECTS`
-
-<br/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Award_Winning-3rd_Community.id-84A98C?style=for-the-badge&logo=star&logoColor=white" width="100%" />
-      </div>
-      <h3>🏙️ SUBALAP</h3>
-      <p>An AI-powered smart city public reporting and dispatch platform built to triage, verify, and streamline citizen complaints in Surabaya.</p>
-      <ul>
-        <li><b>Recognition:</b> 🥉 3rd Place Web Dev Competition @ Community.id</li>
-        <li><b>Role:</b> Project Manager & Frontend Developer</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI_Assisted-354F52?style=flat-square&logo=openai&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Enterprise-Government%20Portal-52796F?style=for-the-badge&logo=civicrm&logoColor=white" width="100%" />
-      </div>
-      <h3>🏛️ Data Desa DPMD Pasuruan</h3>
-      <p>A centralized enterprise digital governance system managing regional village data, administration, and metrics across Pasuruan Regency.</p>
-      <ul>
-        <li><b>Scale:</b> 24 Kecamatan · 365 Desa / Kelurahan</li>
-        <li><b>Role:</b> Fullstack Web Developer (DPMD Kab. Pasuruan)</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Research-Health%20Tech%20App-354F52?style=for-the-badge&logo=safari&logoColor=white" width="100%" />
-      </div>
-      <h3>🌱 Tiny Grow</h3>
-      <p>Cross-platform mobile application developed for internal university research (UNEJ PDP) focusing on maternal health and child growth metrics.</p>
-      <ul>
-        <li><b>Feature:</b> Growth milestone telemetry & health tracking</li>
-        <li><b>Role:</b> Fullstack Developer (Mobile & Cloud BaaS)</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/Live%20System-Real%20Count-748B75?style=for-the-badge&logo=speedtest&logoColor=white" width="100%" />
-      </div>
-      <h3>🗳️ Real Count PETIK '25</h3>
-      <p>Real-time election vote counting and visualization dashboard engineered for instantaneous public ballot counting and verified results.</p>
-      <ul>
-        <li><b>Feature:</b> Live zero-latency tally rendering & audit logic</li>
-        <li><b>Role:</b> Frontend Developer & Real-Count Logic</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### 📈 `04 / GITHUB ANALYTICS & STREAKS`
-
-<div align="center">
-
-  <!-- Streak Stats in Full Sage Green Theme -->
-  <img src="https://streak-stats.demolab.com?user=bahyra26&theme=transparent&border_radius=12&stroke=84A98C&ring=52796F&fire=84A98C&currStreakNum=2F3E46&sideNums=2F3E46&currStreakLabel=52796F&sideLabels=52796F&dates=6F806A" alt="Bahy's Streak Stats" width="95%" />
-
-  <br/><br/>
-
-  <!-- Stats & Top Languages Cards -->
-  <table border="0">
-    <tr>
-      <td>
-        <img height="185em" src="https://github-readme-stats.vercel.app/api?username=bahyra26&show_icons=true&hide_border=false&border_radius=12&border_color=84A98C&bg_color=F7F9F7&title_color=354F52&icon_color=52796F&text_color=2F3E46" alt="Bahy's GitHub Stats" />
-      </td>
-      <td>
-        <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bahyra26&layout=compact&hide_border=false&border_radius=12&border_color=84A98C&bg_color=F7F9F7&title_color=354F52&text_color=2F3E46" alt="Bahy's Top Languages" />
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <!-- Interactive Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bahyra26&bg_color=F7F9F7&color=2F3E46&line=52796F&point=84A98C&area=true&area_color=84A98C33&hide_border=false&border_radius=12" width="98%" alt="Contribution Graph" />
-
-</div>
-
-<br/>
-
----
-
-### 🎧 `05 / BEYOND THE TERMINAL`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-#### ☕ What Keeps Me Ticking
-- 🍵 **Matcha & Espresso**: Great code usually begins with a well-extracted shot or ceremonial matcha.
-- 🎧 **Music for Flow**: Lo-fi, Math Rock, and Ambient Electronic playlists during deep work sessions.
-- 📐 **Design Precision**: Passionate about UI spacing, clean typography, and intuitive user experiences.
-
-</td>
-<td width="50%" valign="top">
-
-#### 💡 Philosophy
-> *"Software engineering isn't just about syntax; it's about solving real problems with empathy, writing code that teammates love to read, and remaining constantly curious."*
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- Interactive Accordion for Fun Facts -->
-<details>
-<summary><b>🎲 Click to Reveal 3 Quick Quirks About Me</b></summary>
-<br/>
-
-1. ⌨️ **Keyboard enthusiast**: Constantly optimizing shortcuts and weaning off mouse dependencies in VS Code.
-2. 🏕️ **Outdoor resets**: When stepping away from code, I enjoy exploring nature and recharging in quiet spaces.
-3. 🌿 **Sage green advocate**: A calming, focused aesthetic that inspires clarity both in life and code.
-
-</details>
-
-<br/>
-
----
-
-### 🤝 `06 / LET'S CONNECT & COLLABORATE`
-
-<div align="center">
-
-  <p>Interested in collaborating on a project, discussing software engineering, or just connecting?</p>
-
-  <a href="https://bahy.my.id">
-    <img src="https://img.shields.io/badge/Portfolio-bahy.my.id-84A98C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/rayyan-ahmad-bahy-rachmandika-231204303">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-52796F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/bahyra26">
-    <img src="https://img.shields.io/badge/GitHub-@bahyra26-354F52?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:5027261073@student.its.ac.id">
-    <img src="https://img.shields.io/badge/Campus_Mail-ITS-2F3E46?style=for-the-badge&logo=gmail&logoColor=white" alt="ITS Mail" />
-  </a>
-
-  <br/><br/>
-
-  **BUILD** 🌱 &nbsp;•&nbsp; **LEARN** 💡 &nbsp;•&nbsp; **SCALE** 🚀 &nbsp;•&nbsp; **REPEAT** 🔁
-
-  <br/><br/>
-
-  <!-- Footer Waving Banner in Matching Sage Green Gradient -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84A98C,50:52796F,100:354F52&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84A98C,50:52796F,100:354F52&height=100&section=footer" width="100%" alt="Footer wave banner" />
 
 </div>
