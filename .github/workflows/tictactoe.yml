@@ -1,0 +1,53 @@
+name: Tic-tac-toe
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  move:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'ttt|move|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: ${{ github.event.issue.title }}
+      PLAYER: ${{ github.event.issue.user.login }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Play the move
+        run: |
+          export MOVE="${TITLE#ttt|move|}"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Two visitors can move at once: if the push loses, replay on the new state.
+          for attempt in 1 2 3 4 5; do
+            git worktree remove -f ../game 2>/dev/null || true
+            git branch -D game 2>/dev/null || true
+            if git ls-remote --exit-code origin refs/heads/game >/dev/null; then
+              git fetch -q origin +refs/heads/game:refs/remotes/origin/game
+              git worktree add -q -B game ../game origin/game
+            else
+              git worktree add -q --orphan -b game ../game
+            fi
+            node scripts/tictactoe.mjs ../game > "$RUNNER_TEMP/reply.md"
+            git -C ../game add -A
+            git -C ../game diff --cached --quiet && exit 0
+            git -C ../game commit -qm "game: update board"
+            git -C ../game push -q origin game && exit 0
+            sleep "$attempt"
+          done
+          exit 1
+      - name: Reply and close
+        if: github.event_name == 'issues'
+        run: |
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue close "$ISSUE"

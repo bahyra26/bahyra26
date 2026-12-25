@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" role="img" aria-label="Terminal introducing Rayyan Ahmad Bahy, next to a waving robot">
+<style>
+text{font:16px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.p{fill:#F2C14E}.cmd{fill:#fff}.out{fill:#CAD2C5}.hi{fill:#84A98C}.big{font-size:32px;font-weight:700;fill:#fff}
+.in{animation:in .35s both}.bob{animation:bob 3s ease-in-out infinite}
+.eyes{transform-origin:60px 37px;animation:blink 4s infinite}.blip{animation:blip 1.6s infinite}
+.wave{transform-origin:113px 94px;animation:wave 1.2s ease-in-out infinite alternate}.cur{animation:cur 1s steps(1) infinite}
+@keyframes in{from{opacity:0}}@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes blip{50%{opacity:.3}}@keyframes wave{from{transform:rotate(8deg)}to{transform:rotate(42deg)}}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="c0"><rect x="50" y="60" width="66.19999999999999" height="26"><animate attributeName="width" values="0;0;66.19999999999999" keyTimes="0;0.548;1" dur="0.73s"/></rect></clipPath><clipPath id="c2"><rect x="50" y="135" width="134.1" height="26"><animate attributeName="width" values="0;0;134.1" keyTimes="0;0.642;1" dur="2.00s"/></rect></clipPath><clipPath id="c6"><rect x="50" y="243" width="124.39999999999999" height="26"><animate attributeName="width" values="0;0;124.39999999999999" keyTimes="0;0.827;1" dur="3.80s"/></rect></clipPath><clipPath id="c8"><rect x="50" y="297" width="202" height="26"><animate attributeName="width" values="0;0;202" keyTimes="0;0.798;1" dur="5.46s"/></rect></clipPath></defs>
+<rect width="880" height="393" rx="14" fill="#16262A"/><path d="M0 14a14 14 0 0 1 14-14h852a14 14 0 0 1 14 14v26H0z" fill="#22383C"/>
+<circle cx="24" cy="20" r="6" fill="#E07A5F"/><circle cx="44" cy="20" r="6" fill="#F2C14E"/><circle cx="64" cy="20" r="6" fill="#84A98C"/>
+<text x="440" y="25" text-anchor="middle" fill="#CAD2C5" style="font-size:13px">bahyra26 ~ zsh</text>
+<text x="32" y="78" class="p">$</text><text x="52" y="78" class="cmd" clip-path="url(#c0)">whoami</text><text x="32" y="119" class="big in" style="animation-delay:0.98s">Rayyan Ahmad Bahy</text><text x="32" y="153" class="p">$</text><text x="52" y="153" class="cmd" clip-path="url(#c2)">cat roles.txt</text><text x="32" y="180" class="out in" style="animation-delay:2.25s">Information Technology student @ ITS Surabaya</text><text x="32" y="207" class="out in" style="animation-delay:2.54s">Programming Staff @ ICHIRO ITS</text><text x="32" y="234" class="out in" style="animation-delay:2.84s">Front-End Staff @ ARA 8.0</text><text x="32" y="261" class="p">$</text><text x="52" y="261" class="cmd" clip-path="url(#c6)">ls projects/</text><text x="32" y="288" class="hi in" style="animation-delay:4.05s">subalap  tiny-grow  data-desa  goalkeeper  saber  koleara</text><text x="32" y="315" class="p">$</text><text x="52" y="315" class="cmd" clip-path="url(#c8)">./tictactoe --vs-bot</text><text x="32" y="342" class="hi in" style="animation-delay:5.71s">Your move. The board is further down this page.</text><text x="32" y="369" class="p">$</text><rect class="cur" x="52" y="355" width="9" height="18" fill="#CAD2C5"/>
+<g transform="translate(700 120)"><g class="bob">
+<path d="M60 0v-20" stroke="#84A98C" stroke-width="5"/><circle cx="60" cy="-25" r="7" fill="#F2C14E" class="blip"/>
+<rect x="8" y="0" width="104" height="76" rx="16" fill="#52796F"/><rect x="20" y="14" width="80" height="46" rx="10" fill="#0F1A1C"/>
+<g class="eyes" fill="#CAD2C5"><rect x="36" y="28" width="12" height="18" rx="4"/><rect x="72" y="28" width="12" height="18" rx="4"/></g>
+<rect x="22" y="84" width="76" height="58" rx="12" fill="#84A98C"/><rect x="42" y="100" width="36" height="8" rx="4" fill="#354F52"/><rect x="42" y="114" width="24" height="8" rx="4" fill="#354F52"/>
+<rect x="0" y="88" width="14" height="42" rx="7" fill="#52796F"/><g class="wave"><rect x="106" y="50" width="14" height="46" rx="7" fill="#52796F"/></g>
+<rect x="32" y="146" width="18" height="24" rx="6" fill="#52796F"/><rect x="70" y="146" width="18" height="24" rx="6" fill="#52796F"/></g>
+<ellipse cx="60" cy="182" rx="46" ry="5" fill="#0A1214"/></g></svg>
