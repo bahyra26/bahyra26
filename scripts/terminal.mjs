@@ -10,8 +10,8 @@ const lines = [
   ['out', 'Front-End Staff @ ARA 8.0'],
   ['cmd', 'ls projects/'],
   ['hi', 'subalap  tiny-grow  data-desa  goalkeeper  saber  koleara'],
-  ['cmd', './tictactoe --vs-bot'],
-  ['hi', 'Your move. The board is further down this page.'],
+  ['cmd', 'open bahy.my.id'],
+  ['hi', 'Portfolio, live demos and contact details.'],
 ];
 let y = 78, t = 0.4, body = '', clips = '';
 lines.forEach(([kind, text], i) => {

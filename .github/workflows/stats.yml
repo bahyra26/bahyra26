@@ -1,4 +1,4 @@
-name: Profile animations
+name: Profile stats
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/stats.mjs, scripts/arcade.mjs, .github/workflows/animations.yml]
+    paths: [scripts/stats.mjs, .github/workflows/stats.yml]
 
 permissions: {}
 
@@ -20,12 +20,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # The library is used directly: its action also reports to the author's server.
-      - run: npm install --no-save --ignore-scripts --no-audit --no-fund pacman-contribution-graph@5.5.2
-      - run: node scripts/arcade.mjs
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          GH_LOGIN: ${{ github.repository_owner }}
       - run: node scripts/stats.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -36,7 +30,7 @@ jobs:
           path: dist
           if-no-files-found: error
 
-  # Only this job can write, and it runs no third-party action.
+  # Only this job can write.
   publish:
     needs: generate
     runs-on: ubuntu-latest
@@ -57,5 +51,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -qm "chore: refresh profile animations"
+          git commit -qm "chore: refresh profile stats"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
