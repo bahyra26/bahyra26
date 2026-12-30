@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/terminal.svg" width="100%" alt="Animated terminal: Rayyan Ahmad Bahy, Information Technology student at ITS Surabaya, Programming Staff at ICHIRO ITS, Front-End Staff at ARA 8.0" />
+  <img src="assets/terminal.svg" width="100%" alt="Animated terminal: Rayyan Ahmad Bahy Rachmandika, Information Technology student at ITS Surabaya, Programming Staff at ICHIRO ITS, Front-End Staff at ARA 8.0" />
 
   <br /><br />
 
